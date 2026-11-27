@@ -1,4 +1,4 @@
-# PrivLens (PS-019)
+# PrivLens
 **PII Discovery & Privacy Evidence Inventory Engine**
 
 **Category:** Cyber Security / Privacy Engineering
